@@ -20,7 +20,7 @@ function cfg(): array
         $cfg += [
             'ontvanger' => 'dave@resultop.nl',
             'afzender' => 'noreply@resultop.nl',
-            'afzender_naam' => 'Result Operating Partners',
+            'afzender_naam' => 'Result Operations',
             'bewaar_dagen' => 365,
             'beheer_ips' => [],
             'beheer_wachtwoord_hash' => '',
@@ -259,7 +259,7 @@ function bevestiging_naar_bezoeker(array $d): bool
     $regels = [
         'Beste ' . $d['naam'] . ',',
         '',
-        'Hartelijk dank voor uw aanvraag voor een kennismakingsgesprek met Result Operating Partners. Wij hebben de volgende gegevens ontvangen:',
+        'Hartelijk dank voor uw aanvraag voor een kennismakingsgesprek met Result Operations. Wij hebben de volgende gegevens ontvangen:',
         '',
         'Voorkeursmoment: ' . nl_datum($d['datum']) . ' om ' . $d['tijd'] . ' uur',
         'Soort gesprek:   ' . soort($d),
@@ -272,11 +272,11 @@ function bevestiging_naar_bezoeker(array $d): bool
         'Met vriendelijke groet,',
         '',
         'Dave Venmans',
-        'Result Operating Partners',
+        'Result Operations',
         $c['ontvanger'],
         '',
         '--',
         'Dit is een automatisch verstuurde bevestiging. Uw gegevens worden uitsluitend gebruikt om contact met u op te nemen over deze aanvraag.',
     ];
-    return verstuur($d['email'], $d['naam'], 'Bevestiging van uw aanvraag - Result Operating Partners', implode("\n", $regels), $c['ontvanger']);
+    return verstuur($d['email'], $d['naam'], 'Bevestiging van uw aanvraag - Result Operations', implode("\n", $regels), $c['ontvanger']);
 }

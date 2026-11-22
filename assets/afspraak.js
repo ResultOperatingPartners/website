@@ -258,7 +258,7 @@
       'Beste ' + data.name + ',', '',
       'Hierbij bevestig ik ons gesprek op ' + longDate(state.date) + ' om ' + state.time + ' uur (' + soort() + ', ' + (CFG.duurMinuten || 30) + ' minuten).',
       hoe, '',
-      'Tot dan!', '', 'Met vriendelijke groet,', 'Dave Venmans', 'Result Operating Partners',
+      'Tot dan!', '', 'Met vriendelijke groet,', 'Dave Venmans', 'Result Operations',
     ].join('\n');
     return 'mailto:' + encodeURIComponent(data.email) + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   }
@@ -300,7 +300,7 @@
       '_template': 'basic',
       '_captcha': 'false',
       '_honey': '',
-      '_autoresponse': 'Beste ' + data.name + ',\n\nBedankt voor je aanvraag voor een kennismakingsgesprek (' + soort() + ') op ' + longDate(state.date) + ' om ' + state.time + ' uur.\n\nDit is een automatische ontvangstbevestiging: Dave bevestigt het gesprek persoonlijk ' + (CFG.bevestigingTermijn || 'binnen één werkdag') + ' per e-mail. Tot die bevestiging staat het moment nog niet definitief vast.\n\nVragen? Mail gerust terug naar ' + EMAIL + '.\n\nMet vriendelijke groet,\nResult Operating Partners',
+      '_autoresponse': 'Beste ' + data.name + ',\n\nBedankt voor je aanvraag voor een kennismakingsgesprek (' + soort() + ') op ' + longDate(state.date) + ' om ' + state.time + ' uur.\n\nDit is een automatische ontvangstbevestiging: Dave bevestigt het gesprek persoonlijk ' + (CFG.bevestigingTermijn || 'binnen één werkdag') + ' per e-mail. Tot die bevestiging staat het moment nog niet definitief vast.\n\nVragen? Mail gerust terug naar ' + EMAIL + '.\n\nMet vriendelijke groet,\nResult Operations',
     };
     var url = CFG.formsubmit.replace('formsubmit.co/', 'formsubmit.co/ajax/');
     var b = $('submit'); var msg = $('msg');

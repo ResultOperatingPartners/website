@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Lokale website-editor voor Result Operating Partners.
+Lokale website-editor voor Result Operations.
 =======================================================
 Start dit script vanaf je computer (niet in de cloud) om de site
 "als een soort PowerPoint" te bewerken: tekst aanklikken en typen,
@@ -144,7 +144,7 @@ class Handler(http.server.BaseHTTPRequestHandler):
             for p in paginas
         )
         html = """<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8">
-<title>Website-editor — Result Operating Partners</title>
+<title>Website-editor — Result Operations</title>
 <style>body{font-family:system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 20px;color:#14213d}
 a{color:#14213d}li{margin:8px 0;font-size:17px}h1{font-size:22px}</style></head>
 <body><h1>Welke pagina wil je bewerken?</h1><ul>%s</ul>

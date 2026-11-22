@@ -1,0 +1,28 @@
+/*
+  Strakker lettertype voor de website.
+  Koppen: Montserrat (dezelfde letter als OPERATIONS in het logo).
+  Lopende tekst: Inter.
+
+  TERUG NAAR HET OUDE LETTERTYPE (Source Sans 3)?
+  Verwijder dit bestand, of hernoem het (bijvoorbeeld naar
+  lettertype-strak.css.uit). De pagina's vallen dan vanzelf terug
+  op het oude lettertype. Verder hoeft er niets te veranderen.
+*/
+
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/Montserrat-var-latin.woff') format('woff')}
+
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/Inter-Regular-latin.woff') format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url('fonts/Inter-Medium-latin.woff') format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/Inter-SemiBold-latin.woff') format('woff')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/Inter-Bold-latin.woff') format('woff')}
+@font-face{font-family:'Inter';font-style:italic;font-weight:400;font-display:swap;src:url('fonts/Inter-Italic-latin.woff') format('woff')}
+
+html:root{
+  --head:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --hw:600;
+  --hls:-.02em;
+}
+html:root body{font-family:var(--body)!important}
+html:root h1,html:root h2,html:root h3{font-family:var(--head)!important;letter-spacing:-.02em}
+html:root .aanbouw{font-family:var(--body)!important}

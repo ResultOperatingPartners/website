@@ -70,7 +70,7 @@ app.http('book', {
 
       const regels = [
         `<p>Beste ${escapeHtml(d.name)},</p>`,
-        `<p>Bedankt voor het inplannen van een kennismakingsgesprek met Result Operating Partners. Hierbij de bevestiging van onze afspraak:</p>`,
+        `<p>Bedankt voor het inplannen van een kennismakingsgesprek met Result Operations. Hierbij de bevestiging van onze afspraak:</p>`,
         `<p><strong>${escapeHtml(datum)}, ${escapeHtml(tijd)}</strong><br>`,
         isTeams
           ? 'Via Microsoft Teams. U kunt deelnemen via de link in deze uitnodiging.'
@@ -79,11 +79,11 @@ app.http('book', {
         d.company ? `<p>Organisatie: ${escapeHtml(d.company)}</p>` : '',
         d.message ? `<p>Uw toelichting:<br>${escapeHtml(d.message).replace(/\n/g, '<br>')}</p>` : '',
         '<p>Kunt u onverhoopt niet? Laat het ons dan weten door te reageren op deze uitnodiging of te mailen naar dave@resultop.nl.</p>',
-        '<p>Met vriendelijke groet,<br>Dave Venmans<br>Result Operating Partners</p>',
+        '<p>Met vriendelijke groet,<br>Dave Venmans<br>Result Operations</p>',
       ];
 
       const event = {
-        subject: `Kennismaking Result Operating Partners${isTeams ? ' (Teams)' : ' (telefonisch)'}`,
+        subject: `Kennismaking Result Operations${isTeams ? ' (Teams)' : ' (telefonisch)'}`,
         body: { contentType: 'HTML', content: regels.join('\n') },
         start: { dateTime: `${d.date}T${d.time}:00`, timeZone: GRAPH_TZ },
         end: { dateTime: `${d.date}T${hhmm(endMin)}:00`, timeZone: GRAPH_TZ },
