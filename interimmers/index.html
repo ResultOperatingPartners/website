@@ -66,6 +66,19 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 .top img.logo-compact{height:58px}
 @media(max-width:640px){.top img.logo-compact{height:40px}}
 </style>
+<!-- HERO-FOTO start (verwijder van hier t/m "einde" om de foto achter de kop weg te halen) -->
+<style>
+.hero{position:relative;isolation:isolate;overflow:hidden;padding-top:56px;padding-bottom:150px}
+.hero::before{content:"";position:absolute;top:0;bottom:0;right:0;width:min(62%,900px);z-index:-2;background:url("../assets/interim-result-framework.jpg") 45% 4%/cover no-repeat;opacity:.8;filter:saturate(.85);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 25%,#000 60%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.35) 25%,#000 60%)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,33,61,.97) 0%,rgba(20,33,61,.88) 38%,rgba(20,33,61,.35) 75%,rgba(20,33,61,.2) 100%)}
+.hero p{color:#c8d0de}
+main{position:relative;z-index:1}
+@media(max-width:640px){.hero{padding-top:28px;padding-bottom:110px}.hero::before{width:100%;opacity:.3;background-position:50% 15%;-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,transparent 100%)}.hero::after{background:rgba(20,33,61,.82)}}
+</style>
+<!-- HERO-FOTO einde -->
+<!-- UITLIJNING start (witte kaart even breed als de kop) -->
+<style>@media(min-width:909px){main{max-width:908px}}</style>
+<!-- UITLIJNING einde -->
 </head>
 <body>
 <div class="aanbouw" role="note" style="background:#c9a227;color:#14213d;font:500 15px/1.45 'Source Sans 3',system-ui,sans-serif;text-align:center;padding:12px 16px"><strong style="font-weight:700">Tijdelijke website.</strong> De definitieve website van Result Operations is in ontwikkeling; teksten, vormgeving en functies kunnen nog veranderen. Vragen? <a href="mailto:dave@resultop.nl" style="color:#14213d;font-weight:700" class="">Neem direct contact op</a>.</div>
@@ -76,7 +89,7 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
 
 <section class="hero"><div class="hero-in">
   <span class="eyebrow">Voor interim-professionals</span>
-  <h1 class="">Werk mee volgens het Result Framework</h1>
+  <h1 class="">Bouw mee volgens het Result Framework</h1>
   <p class="">Ben je een ervaren interim manager of specialist en wil je bijdragen aan meetbaar resultaat? Sluit je aan bij het netwerk van Result Operations.</p>
 </div></section>
 
@@ -84,9 +97,9 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
   <h2 class="">Waarom aansluiten</h2>
   <p class="lead">Wij zoeken professionals die met de organisatie meebouwen aan concreet, meetbaar resultaat.</p>
   <div class="grid2">
-    <div class="blok"><h3 class="">Interessante opdrachten</h3><p class="">Opdrachten bij MKB, groot MKB, professional service firms en portefeuillebedrijven van private equity.</p></div>
+    <div class="blok"><h3 class="">Interessante opdrachten</h3><p class="">Opdrachten bij Professional Service Firms, MKB, Groot MKB en portefeuillebedrijven van Private Equity.</p></div>
     <div class="blok"><h3 class="">Een bewezen werkwijze</h3><p class="">Je werkt volgens het Result Framework: van scan en voorstel tot implementatie en continu verbeteren.</p></div>
-    <div class="blok"><h3 class="">Samen sterker</h3><p class="">Je maakt deel uit van ons eigen netwerk en kunt terugvallen op kennis en ervaring van collega's</p></div>
+    <div class="blok"><h3 class="">Samen sterker</h3><p class="">Je maakt deel uit van ons eigen netwerk en kunt terugvallen op kennis en ervaring van collega's.</p></div>
     <div class="blok"><h3 class="">Resultaat telt</h3><p class="">Duidelijke afspraken over doelen en acties, en waar het kan een beloning die meegroeit met het resultaat.</p></div>
   </div>
 
@@ -94,7 +107,7 @@ form{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
   <ul>
     <li class="">ervaren interim managers met operationele, financiële, commerciële of technologische expertise;</li>
     <li class="">een bewezen trackrecord in (proces)verbetering op het gebied van finance, inkoop en contractmanagement, vastgoed, business development, marketing, HR of IT;</li>
-    <li class="">professionals die nuchter en daadkrachtig werken en zich het Result Framework eigen willen maken</li>
+    <li class="">professionals die nuchter en daadkrachtig werken en zich het Result Framework eigen willen maken.</li>
   </ul>
 
   <h2 class="">Zo werkt het</h2>
