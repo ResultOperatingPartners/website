@@ -1,4 +1,21 @@
+# Zoekmachines en AI-assistenten zijn welkom op deze website.
 User-agent: *
+Disallow: /beheer/
+Disallow: /api/
+
+# Expliciet toegestaan: AI- en zoekmachines
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Applebot
+User-agent: Applebot-Extended
 Disallow: /beheer/
 Disallow: /api/
 
