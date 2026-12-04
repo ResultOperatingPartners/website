@@ -311,26 +311,98 @@ footer .foot-logo{height:112px}
 </div>
 </div></section>
 
-<section class="waarom">
-<!-- FOTO-NAAST start --><div class="wrap"><div class="foto-naast waarom-kop"><!-- FOTO-NAAST einde -->
-<span class="eyebrow">Waarom wij</span><div class="head" style="margin-bottom:0"><h2 class="">COO en netwerk die meebouwen aan resultaat</h2>
-<p class=""><br></p></div>
-<!-- FOTO-NAAST start --><figure class="foto-band-door"><img src="assets/netwerk-professionals.jpg" alt="Professionals in gesprek tijdens een netwerkbijeenkomst" width="1536" height="508" loading="lazy"></figure></div></div><!-- FOTO-NAAST einde -->
-<div class="wrap why-grid">
-<div>
-<div class="quote">“Concrete afspraken, gerichte acties en aantoonbaar resultaat.”</div>
-</div>
-<ul class="why">
-<li class=""><strong class="">Praktijkervaring als COO</strong><span class="">Wij hebben zelf een trackrecord in het optimaliseren van de bedrijfsvoering en het behalen van een uitstekend resultaat.</span></li>
-<li class=""><strong class="">Een bewezen werkwijze</strong><span class="">Het Result Framework zorgt dat elke stap helder en meetbaar is, van scan tot borging.</span></li>
-<li class=""><strong class="">Vanuit jouw uitdaging</strong><span class="">We beginnen bij jouw vraagstuk en stemmen de aanpak daar volledig op af.</span></li>
-<li class=""><strong class="">Betrouwbare partner</strong><span class="">We blijven betrokken tot het resultaat staat en doen wat we afspreken.</span></li>
-</ul>
-</div></section>
+<!-- WAAROM + ERVARINGEN start -->
+<style>
+.quotes{background:var(--hero-bg);color:var(--hero-fg)}
+.quotes .head h2{color:var(--hero-fg)}.quotes .head p{color:var(--hero-muted)}
+.r-wrap{display:grid;grid-template-columns:minmax(0,480px) 1fr;gap:72px;align-items:center;margin-top:10px}
+.r-ring{position:relative;width:100%;aspect-ratio:1;max-width:480px}
+.r-ring::before{content:"";position:absolute;inset:13%;border-radius:50%;border:1px solid rgba(201,162,39,.35)}
+.r-mid{position:absolute;inset:34%;border-radius:50%;background:rgba(255,255,255,.04);display:grid;place-items:center;font-family:Georgia,serif;font-size:84px;line-height:1;color:var(--accent);padding-top:28px}
+.r-mid img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}.r-mid.met-beeld{padding:0;background:none;border:3px solid var(--accent);overflow:hidden;box-shadow:0 0 0 10px rgba(201,162,39,.1)}
+.r-mid.r-tekst{inset:29%;font-family:var(--head);font-size:clamp(16px,4.2vw,18px);line-height:1.3;padding:0 2%;text-align:center;color:var(--hero-fg)}.r-tekst b{font-weight:700;color:var(--accent)}.r-tekst span{display:block}.r-tekst small{display:block;margin-top:4px;font-size:max(13px,.8em);color:var(--hero-muted)}.r-tekst .tik{display:none}@media (hover:none){.r-tekst .tik{display:inline}.r-tekst .muis{display:none}}
+.r-foto{position:absolute;left:50%;top:50%;width:22%;aspect-ratio:1;margin:-11% 0 0 -11%;border-radius:50%;padding:0;border:3px solid rgba(201,162,39,.45);background:#22325a;cursor:pointer;overflow:hidden;
+ transform:rotate(calc(var(--i) * 60deg - 90deg)) translate(185%) rotate(calc(var(--i) * -60deg + 90deg));transition:border-color .3s,box-shadow .3s,filter .3s;filter:grayscale(.35) brightness(.85)}
+.r-foto img{width:100%;height:100%;object-fit:cover;display:block}
+.r-foto:hover,.r-foto:focus-visible{filter:none;border-color:var(--accent);outline:none}
+.r-foto[aria-current="true"]{filter:none;border-color:var(--accent);box-shadow:0 0 0 6px rgba(201,162,39,.18)}
+.r-quotes{display:grid;align-items:center}.r-quote{margin:0;grid-area:1/1;transition:opacity .45s,transform .45s}.r-quote.uit{visibility:hidden;opacity:0;transform:translateY(8px)}
+.r-quote blockquote{font-family:var(--head);font-size:clamp(19px,1.9vw,23px);line-height:1.6;color:#eef1f6;font-style:italic;margin:0 0 28px}
+.r-quote figcaption{display:flex;flex-direction:column;gap:3px;border-left:3px solid var(--accent);padding-left:18px}
+.r-naam{font-family:var(--head);font-weight:700;font-size:19px}
+.r-functie{color:var(--hero-muted);font-size:15px}
+.r-quote .q-label{margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--accent)}
+@keyframes rIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.r-wrap{grid-template-columns:1fr;gap:40px}.r-ring{max-width:340px;margin:0 auto}.r-quotes{align-items:start}.r-quote blockquote{font-size:18px;margin-bottom:22px}.r-quote .q-label{font-size:12px}}
+@media (prefers-reduced-motion:reduce){.r-quote{transition:none}}
 
-<section class="interim-teaser"><div class="wrap teaser">
-<div><span class="eyebrow">Voor interim-professionals</span><h2 class="">Bouw mee volgens het Result Framework</h2>
-<p class="">Ben je een ervaren zelfstandige en wil je bijdragen aan meetbaar resultaat bij Professional Service Firms, Groot MKB en Private Equity? Maak kennis met onze unieke aanpak en sluit je aan bij ons netwerk.</p></div>
+.wz{background:var(--hero-bg);color:var(--hero-fg);border-top:0!important}
+.wz .head h2{color:var(--hero-fg)}
+.wz-punten{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:8px 0 84px;padding:0;list-style:none}
+.wz-punten li{border-top:2px solid var(--accent);padding-top:18px}
+.wz-punten strong{display:block;font-family:var(--head);font-size:18px;margin-bottom:6px;color:var(--hero-fg)}
+.wz-punten span{color:var(--hero-muted);font-size:15.5px;line-height:1.55}
+.wz-sub{display:flex;align-items:baseline;gap:18px;margin-bottom:28px}
+.wz-sub h3{font-size:clamp(24px,2.6vw,30px);color:var(--hero-fg)}
+.wz-sub p{color:var(--hero-muted);font-size:15.5px;margin:0}
+@media (max-width:900px){.wz-punten{grid-template-columns:1fr 1fr;gap:26px 22px;margin-bottom:60px}.wz-sub{display:block}.wz-sub p{margin-top:8px}}
+@media (max-width:560px){.wz-punten{grid-template-columns:1fr}}
+.it-strip{background:var(--surface);padding:34px 0!important}
+.it-strip .teaser{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.it-strip p{margin:0;font-size:17px;color:var(--fg);flex:1;max-width:none}.it-strip p strong{font-family:var(--head)}
+</style>
+<section class="waarom wz" id="ervaringen"><div class="wrap">
+<div class="head"><span class="eyebrow">Waarom wij</span><h2>COO en netwerk die meebouwen aan resultaat</h2></div>
+<ul class="wz-punten">
+<li><strong>Praktijkervaring als COO</strong><span>Wij hebben zelf een trackrecord in het optimaliseren van de bedrijfsvoering en het behalen van een uitstekend resultaat.</span></li>
+<li><strong>Een bewezen werkwijze</strong><span>Het Result Framework zorgt dat elke stap helder en meetbaar is, van scan tot borging.</span></li>
+<li><strong>Vanuit jouw uitdaging</strong><span>We beginnen bij jouw vraagstuk en stemmen de aanpak daar volledig op af.</span></li>
+<li><strong>Betrouwbare partner</strong><span>We blijven betrokken tot het resultaat staat en doen wat we afspreken.</span></li>
+</ul>
+<div class="wz-sub"><h3>Wat anderen zeggen over de samenwerking</h3></div>
+<div class="r-wrap">
+<div class="r-ring">
+<div class="r-mid r-tekst" aria-hidden="true"><span><b class="muis">Klik</b><b class="tik">Tik</b> op een foto<small>en lees de ervaring</small></span></div>
+<button class="r-foto" type="button" style="--i:0" data-i="0" aria-label="Quote van Rob Kreukniet" aria-current="true"><img src="assets/ervaringen/rob-kreukniet.jpg" alt="Rob Kreukniet" width="96" height="96" loading="lazy"></button>
+<button class="r-foto" type="button" style="--i:1" data-i="1" aria-label="Quote van Wouter Koelewijn"><img src="assets/ervaringen/wouter-koelewijn.jpg" alt="Wouter Koelewijn" width="96" height="96" loading="lazy"></button>
+<button class="r-foto" type="button" style="--i:2" data-i="2" aria-label="Quote van Mervyn Odink"><img src="assets/ervaringen/mervyn-odink.jpg" alt="Mervyn Odink" width="96" height="96" loading="lazy"></button>
+<button class="r-foto" type="button" style="--i:3" data-i="3" aria-label="Quote van Arnold van der Veen"><img src="assets/ervaringen/arnold-van-der-veen.jpg" alt="Arnold van der Veen" width="96" height="96" loading="lazy"></button>
+<button class="r-foto" type="button" style="--i:4" data-i="4" aria-label="Quote van Eva Peeters"><img src="assets/ervaringen/eva-peeters.jpg" alt="Eva Peeters" width="96" height="96" loading="lazy"></button>
+<button class="r-foto" type="button" style="--i:5" data-i="5" aria-label="Quote van Lennard Moers"><img src="assets/ervaringen/lennard-moers.jpg" alt="Lennard Moers" width="96" height="96" loading="lazy"></button>
+</div>
+<div class="r-quotes" aria-live="polite">
+<figure class="r-quote" data-i="0">
+<blockquote>Dave zorgt vanuit een positieve mindset en gedragen strategie voor echte executie. Bij KPMG heeft Dave vanuit zijn rol als COO Business Services verschillende belangrijke projecten geleid die hebben gezorgd voor een effectieve en efficiënte operatie, waarmee hij echt impact heeft gemaakt.</blockquote>
+<figcaption><span class="r-naam">Rob Kreukniet</span><span class="r-functie">Voormalig COO, KPMG Nederland</span><span class="q-label">Collega</span></figcaption>
+</figure>
+<figure class="r-quote uit" data-i="1">
+<blockquote>Ik ken Dave als een professioneel bestuurslid met oog voor de mens en executiekracht. Hij levert een substantiële bijdrage aan de ontwikkeling van ons kantoor, onder meer op financieel vlak, bij de implementatie van IT en AI en in de inrichting van processen in brede zin.</blockquote>
+<figcaption><span class="r-naam">Wouter Koelewijn</span><span class="r-functie">Advocaat, partner en lid dagelijks bestuur, VBK advocaten &amp; notarissen</span><span class="q-label">Bestuurscollega</span></figcaption>
+</figure>
+<figure class="r-quote uit" data-i="2">
+<blockquote>Dave heb ik leren kennen als een pragmatische adviseur met een hands-on mentaliteit. In no time heeft hij zich mijn business eigen gemaakt. Door zijn kennis en ervaring heeft hij een financiële optimalisatie doorgevoerd en processen gestroomlijnd. Iedere ondernemer gun je een ‘Dave’!</blockquote>
+<figcaption><span class="r-naam">Mervyn Odink</span><span class="r-functie">Partner, AVVR advocaten en notariaat</span><span class="q-label">Collega</span></figcaption>
+</figure>
+<figure class="r-quote uit" data-i="3">
+<blockquote>Dave is een veranderaar die structuur aanbrengt en organisaties efficiënter maakt. Hij bepaalt de koers, zet grote veranderprogramma's in gang en houdt de regie. Ik heb meerdere keren met hem samengewerkt en dat van dichtbij meegemaakt.</blockquote>
+<figcaption><span class="r-naam">Arnold van der Veen</span><span class="r-functie">IT Chef de Mission, Meerstadt</span><span class="q-label">Interim-professional</span></figcaption>
+</figure>
+<figure class="r-quote uit" data-i="4">
+<blockquote>Ik heb Dave leren kennen als een COO die heel betrokken is maar daarnaast veel vertrouwen geeft, waardoor je de ruimte voelt om je project neer te zetten op jouw manier. Samen hebben we een Legal <span style="white-space:nowrap">AI-platform</span> versneld, maar met de juiste waarborgen, uitgerold op een advocatenkantoor. Daarbij hebben we nauw samengewerkt tijdens de onderhandelingen met de leverancier en de overige betrokken stakeholders. Met begrip voor alle belangen, maar ook met een pragmatische insteek, zijn alle termijnen gehaald en ruim 120 fee earners succesvol ge-onboard.</blockquote>
+<figcaption><span class="r-naam">Eva Peeters</span><span class="r-functie">(Legal) Projectmanager, LegalTech en oprichter <span style="white-space:nowrap">L-ime</span></span><span class="q-label">Interim-professional</span></figcaption>
+</figure>
+<figure class="r-quote uit" data-i="5">
+<blockquote>Dave combineert zakelijke scherpte met oprechte betrokkenheid: hij raakt mensen en krijgt ze in beweging. Tegelijk zorgt hij in korte tijd voor de structuur en duidelijkheid waarin teams kunnen presteren en ontwikkelen.</blockquote>
+<figcaption><span class="r-naam">Lennard Moers</span><span class="r-functie">HR Project Lead, VBK advocaten &amp; notarissen</span><span class="q-label">Collega</span></figcaption>
+</figure>
+</div>
+</div>
+</div></section>
+<script src="assets/quotes.js" defer></script>
+<!-- WAAROM + ERVARINGEN einde -->
+
+<section class="interim-teaser it-strip"><div class="wrap teaser">
+<p><strong>Ben je interim-professional?</strong> Bouw mee volgens het Result Framework en sluit je aan bij ons netwerk.</p>
 <a class="btn solid" href="interimmers/">Meer informatie en aanmelden</a>
 </div></section>
 
